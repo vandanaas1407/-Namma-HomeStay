@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- HOME NAME -->
+        <TextView
+            android:id="@+id/tvHomeName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Homestay Name"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/textPrimary"/>
+
+
+        <!-- RATING -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⭐ 4.5 rating"
+            android:layout_marginTop="4dp"/>
+
+        <!-- LOCATION -->
+        <TextView
+            android:id="@+id/tvLocation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📍 Chikmagalur"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- IMAGE GALLERY -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerImages"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:nestedScrollingEnabled="false"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- ROOMS TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🏡 Rooms"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <!-- ROOMS LIST -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerRooms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- MENU TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🍽 Menu"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <!-- MENU TEXT -->
+        <TextView
+            android:id="@+id/tvMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Menu here"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- EDIT MENU -->
+        <Button
+            android:id="@+id/btnEditMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✏ EDIT MENU"
+            android:backgroundTint="@color/accent"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- ABOUT -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ℹ️ About"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nice homestay"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- CHECKLIST -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✔ Verification"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🧼 Clean Rooms"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🍽 Hygienic Kitchen"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🛡 Safe Stay"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="👨‍💼 Verified Owner"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- CALL BUTTON -->
+        <Button
+            android:id="@+id/btnCall"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="📞 CALL"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/primary"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- BOOK BUTTON -->
+        <Button
+            android:id="@+id/btnBook"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="📅 BOOK NOW"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/accent"/>
+        <Button
+            android:id="@+id/btnViewBookings"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="📋 VIEW BOOKINGS"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/primary"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

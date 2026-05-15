@@ -1,0 +1,9 @@
+<resources>
+    <color name="primary">#2E7D32</color> <!-- soft green -->
+    <color name="primaryDark">#1B5E20</color>
+    <color name="accent">#FF7043</color> <!-- soft orange -->
+    <color name="background">#F5F5F5</color>
+    <color name="card">#FFFFFF</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+</resources>
